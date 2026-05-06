@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KattButik</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="main-header">
+      <div class="logo-box">
+        <img src="img/katt-logo.webp" alt="katt-logo" id="logo-img" />
+
+        <h1>Katt Butik</h1>
+      </div>
+      <nav class="main-link">
+        <a href="index.html">Hem</a>
+        <a href="catpage.html">Katter</a>
+        <a href="#">Om Oss</a>
+        <a href="cart.html">Varukorg</a>
+      </nav>
+    </header>
+    <main class="cat-page">
+      <section class="cat-page-header">
+        <h2>Våra katter</h2>
+        <p>
+          Här kan du se olika kattraser från hela värden. Sök efter din favorit
+          och lägg katten i varukorgen.
+        </p>
+      </section>
+
+      <section class="search-cat">
+        <input type="text" id="search-input" placeholder="Sök efter katt" />
+      </section>
+
+      <section id="cat-list" class="cat-list"></section>
+
+      <div class="pagination">
+        <button id="prev-btn">Föregående</button>
+        <span id="page-info">Sida 1</span>
+        <button id="next-btn">Nästa</button>
+      </div>
+    </main>
+  </body>
+</html>

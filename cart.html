@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KattButik</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="cart.js" defer></script>
+  </head>
+  <body>
+    <header class="main-header">
+      <div class="logo-box">
+        <img src="img/katt-logo.webp" alt="katt-logo" id="logo-img" />
+        <h1>Katt Butik</h1>
+      </div>
+      <nav class="main-link">
+        <a href="index.html">Hem</a>
+        <a href="catpage.html">Katter</a>
+        <a href="#">Om Oss</a>
+        <a href="cart.html">Varukorg</a>
+      </nav>
+    </header>
+    <main class="cart-page">
+      <section class="cart-header">
+        <h2>Din varukorg</h2>
+        <p>Här ser du katterna du har lagt till i varukorgen.</p>
+      </section>
+      <section id="cart-list" class="cart-list"></section>
+      <section class="order-section">
+        <h2>Beställning</h2>
+        <form id="order-form">
+          <label for="customer-name">Namn</label>
+          <input type="text" id="customer-name" required />
+          <label for="customer-email">E-postadress</label>
+          <input type="email" id="customer-email" required />
+
+          <label for="customer-address">Leveransadress</label>
+          <textarea id="customer-address" rows="4" required></textarea>
+
+          <button type="submit" class="order-btn">Skicka order</button>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>
