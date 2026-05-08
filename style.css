@@ -359,3 +359,43 @@ main {
   font-size: 18px;
   grid-column: 1 / -1;
 }
+
+.about-page {
+  padding: 60px 8%;
+  min-height: 70vh;
+  background-color: #fffdf8;
+}
+
+.about-owner {
+  max-width: 800px;
+  margin: 0 auto;
+  background-color: #f5eedf;
+  padding: 40px;
+  border-radius: 16px;
+  border: 1px solid #ddd2bd;
+}
+
+.about-owner h2 {
+  font-size: 36px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.about-owner p {
+  font-size: 16px;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.contact-box {
+  margin-top: 30px;
+  padding: 25px;
+  background-color: #fffdf8;
+  border-radius: 14px;
+  border: 1px solid #ddd2bd;
+}
+
+.contact-box h3 {
+  font-size: 24px;
+  margin-bottom: 15px;
+}
